@@ -1,0 +1,392 @@
+{
+  "profile": {
+    "name": "Krisna Bagus Riyatno",
+    "title": "Web & Android Developer | Software Engineering Student",
+    "about": "Siswa SMK jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) yang berfokus pada Web Development dan Android Development. Memiliki keahlian dalam pengembangan sisi Front-End maupun Back-End menggunakan HTML, CSS, JavaScript, dan Java. Seorang pembelajar cepat yang mampu bekerja sama secara efektif dalam tim untuk menyelesaikan proyek tepat waktu. Saat ini, sedang menjalani/mempersiapkan kesempatan PKL untuk mengaplikasikan kemampuan teknis dan berkontribusi langsung dalam proyek nyata di industri.",
+    "birth_info": "Surakarta, 25 Desember 2008",
+    "location": "Laweyan, Surakarta, Indonesia",
+    "profile_image": "assets/INIGW.png",
+    "cover_image": "assets/INIGW.png",
+    "resume": "assets/cv/CV ATS.pdf"
+  },
+  "typewriter": [
+    "Web Developer",
+    "Android Developer",
+    "IoT Enthusiast",
+    "PPLG Student"
+  ],
+  "theme": {
+    "primary": "#2563eb",
+    "secondary": "#7c3aed",
+    "accent": "#06b6d4",
+    "mode": "dark"
+  },
+  "cta": {
+    "primary": "Download CV",
+    "secondary": "Contact Me"
+  },
+  "contact": {
+    "phone": "+6281228929287",
+    "email": "raptoroficial777@gmail.com",
+    "address": "Pajang, Laweyan, Surakarta"
+  },
+  "socials": {
+    "github": "https://github.com/baguskrisna-dcotor",
+    "linkedin": "https://www.linkedin.com/in/krisna-bagus-70a439378/",
+    "instagram": "https://www.instagram.com/koenirdo_lerazaria?igsh=dTVkNHkzZW1vemVw",
+    "youtube": "https://www.youtube.com/@RaptorOfficial-b5p",
+    "tiktok": "tiktok.com/@.official0194"
+  },
+  "education": [
+    {
+      "school": "SMK N 2 Surakarta",
+      "degree": "State Vocational High School",
+      "major": "Pengembangan Perangkat Lunak dan Gim (PPLG)",
+      "period": "2024 - 2027"
+    },
+    {
+      "school": "SMP N 9 Surakarta",
+      "degree": "State Junior High School",
+      "major": "General Education",
+      "period": "2021 - 2024"
+    }
+  ],
+  "stats": [
+    { "label": "Projects Completed", "value": 7, "suffix": "+" },
+    { "label": "Technologies Mastered", "value": 12, "suffix": "" },
+    { "label": "GitHub Repositories", "value": 10, "suffix": "" },
+    { "label": "Years of Learning", "value": 3, "suffix": "" }
+  ],
+  "services": [
+    {
+      "name": "Website Development",
+      "icon": "🌐",
+      "desc": "Membangun website portofolio, dashboard, maupun landing page interaktif, responsif, dan modern."
+    },
+    {
+      "name": "Android Development",
+      "icon": "📱",
+      "desc": "Mengembangkan aplikasi mobile Android native menggunakan Android Studio dan bahasa Java."
+    },
+    {
+      "name": "UI Implementation & Integration",
+      "icon": "🎨",
+      "desc": "Mengimplementasikan desain antarmuka modern dan menghubungkannya dengan integrasi REST API serta database."
+    },
+    {
+      "name": "IoT Prototyping",
+      "icon": "⚙️",
+      "desc": "Merancang simulasi dan prototipe sistem perangkat cerdas berbasis ESP32 dan Arduino IDE."
+    }
+  ],
+  "interests": [
+    "Artificial Intelligence",
+    "Internet of Things",
+    "Web Development",
+    "Android Development",
+    "Open Source"
+  ],
+  "skills": [
+    { "name": "HTML", "level": 95, "category": "frontend" },
+    { "name": "CSS", "level": 90, "category": "frontend" },
+    { "name": "JavaScript", "level": 88, "category": "frontend" },
+    { "name": "Java", "level": 85, "category": "mobile" },
+    { "name": "Python", "level": 75, "category": "others" }
+  ],
+  "tech_stack": {
+    "frontend": ["HTML", "CSS", "JavaScript", "Tailwind CSS"],
+    "mobile": ["Java", "Android Studio", "XML", "SQLite"],
+    "backend_and_db": ["Supabase", "Firebase Realtime Database"],
+    "iot": ["ESP32", "Arduino IDE", "Wokwi", "Tinkercad"]
+  },
+  "tools_and_learning": {
+    "tools": ["Git", "GitHub", "Vercel"],
+    "other_languages": ["JSX", "XML"],
+    "soft_skills": ["Teamwork", "Critical Thinking", "Leadership", "Fast Learner"],
+    "languages": ["Indonesian (Native)", "English (Conversational)"]
+  },
+  "experience": [
+    {
+      "title": "Software Engineering Intern",
+      "company": "Enuma Technology (at Universitas Sebelas Maret - UNS)",
+      "period": "2026",
+      "description": "Magang intensif berfokus pada kolaborasi alur kerja GitHub, Web Development (Supabase & Vercel deployment), serta eksperimen IoT (ESP32, Wokwi Simulation, Firebase integration, Tinkercad)."
+    },
+    {
+      "title": "Samsung Innovation Campus (SIC) Participant",
+      "company": "Samsung Electronics Indonesia",
+      "period": "2025 - 2026",
+      "description": "Mengikuti pelatihan intensif teknologi digital, logika pemecahan masalah, dan pemrograman dasar hingga tingkat lanjut yang terbagi dalam beberapa tahapan seleksi kompetisi."
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Samsung Innovation Campus Batch 7 Participant",
+      "year": "2026"
+    },
+    {
+      "title": "Completed IoT & Full-Stack Magang Training",
+      "year": "2026"
+    },
+    {
+      "title": "Completed Multiple Responsive Web Projects",
+      "year": "2026"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Samsung Innovation Campus Batch 7",
+      "issuer": "Samsung Indonesia",
+      "year": "2026",
+      "image": "assets/Cert.jpeg"
+    },
+    {
+      "title": "IoT Training",
+      "issuer": "Enuma Technology",
+      "year": "2026",
+      "image": "assets/IOT.jpeg"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Cafeku",
+      "category": "Android",
+      "type": "Team Project",
+      "year": "2025",
+      "status": "Completed",
+      "featured": true,
+      "thumbnail": "assets/CAFEKU.png",
+      "technologies": ["Android Studio", "Java", "XML", "SQLite", "Supabase"],
+      "description": "Aplikasi mobile komersial untuk manajemen dan pemesanan menu kafe yang responsif, memanfaatkan sinkronisasi antara database lokal dan Supabase.",
+      "github": "https://github.com/baguskrisna-dcotor/Cafeku",
+      "demo": ""
+    },
+    {
+      "name": "Ratingku",
+      "category": "Web",
+      "type": "Team Project",
+      "year": "2025",
+      "status": "Completed",
+      "featured": true,
+      "thumbnail": "assets/RATINGKU.png",
+      "technologies": ["HTML", "CSS", "JavaScript", "Supabase", "TMDB API"],
+      "description": "Platform jejaring sosial bagi penikmat film untuk mengekspresikan ulasan. Terintegrasi dengan TMDB API untuk menyediakan data konten film yang lengkap.",
+      "github": "https://github.com/FourCodeBlack/ratingku",
+      "demo": ""
+    },
+    {
+      "name": "Indonesia Disaster Intelligence Dashboard",
+      "category": "Web",
+      "type": "Individual Project",
+      "year": "2025",
+      "status": "Completed",
+      "featured": true,
+      "thumbnail": "assets/Disaster.png",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "description": "Dashboard informatif untuk memantau dan menyajikan data intelijen terkait bencana alam di Indonesia secara visual.",
+      "github": "https://github.com/baguskrisna-dcotor/Indonesia-Disaster-Intelligence-Dashboard",
+      "demo": ""
+    },
+    {
+      "name": "Supabase Enuma",
+      "category": "Web",
+      "type": "Magang Project",
+      "year": "2026",
+      "status": "Completed",
+      "featured": true,
+      "thumbnail": "assets/Flight.png",
+      "technologies": ["HTML", "CSS", "JavaScript", "Supabase", "Vercel"],
+      "description": "Proyek eksplorasi integrasi database modern Supabase yang di-deploy ke platform Vercel selama masa pelatihan magang.",
+      "github": "https://github.com/baguskrisna-dcotor/Supabase_Enuma",
+      "demo": "https://supabase-enuma-t2z9.vercel.app"
+    },
+    {
+      "name": "Monitor Suhu dan Kelembaban IoT",
+      "category": "IoT",
+      "type": "Magang Project",
+      "year": "2026",
+      "status": "Completed",
+      "featured": true,
+      "thumbnail": "assets/MonitorSuhu.png",
+      "technologies": ["ESP32", "Arduino IDE", "DHT22 Sensor", "Firebase RTDB"],
+      "description": "Sistem monitoring suhu dan kelembapan berbasis mikrokontroler ESP32 yang terhubung ke Firebase Realtime Database.",
+      "github": "https://github.com/baguskrisna-dcotor/Monitor-Suhu-dan-Kelembaban.git",
+      "demo": "https://wokwi-enuma-default-rtdb.asia-southeast1.firebasedatabase.app"
+    },
+    {
+      "name": "Comfort Monitor",
+      "category": "IoT",
+      "type": "Team Project",
+      "year": "2025",
+      "status": "Completed",
+      "featured": false,
+      "thumbnail": "assets/COMFORTM.jpeg",
+      "technologies": ["ESP32", "Arduino IDE", "Sensors", "Android App"],
+      "description": "Perangkat IoT pemantau kondisi ruangan (suhu, kelembapan, intensitas cahaya) berbasis ESP32 yang terintegrasi ke aplikasi mobile.",
+      "github": "",
+      "demo": ""
+    },
+    {
+      "name": "Pokelu",
+      "category": "Web",
+      "type": "Project",
+      "year": "2024",
+      "status": "Completed",
+      "featured": false,
+      "thumbnail": "assets/POKELU.png",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "description": "Aplikasi berbasis web yang dikembangkan untuk tujuan repositori atau fungsionalitas khusus proyek.",
+      "github": "https://github.com/FourCodeBlack/pokelu",
+      "demo": ""
+    }
+  ],
+  "internship": {
+    "company": "Enuma Technology",
+    "location": "Universitas Sebelas Maret (UNS)",
+    "position": "Software Engineering Intern",
+    "focus": ["Web Development", "IoT", "GitHub", "ESP32", "Supabase", "Firebase"],
+    "timeline": {
+      "start_date": "July 20th",
+      "working_hours": "09:00 - 16:00 WIB",
+      "venue": "Lab 3 (1st Floor), UNS",
+      "dress_code": "Smart Casual",
+      "training_schedule": [
+        {
+          "day": 1,
+          "topic": "GitHub Collaboration & React Vite",
+          "links": {
+            "github": "Sedang dikerjakan (menyusul)"
+          },
+          "details": {
+            "concepts": [
+              {
+                "name": "ReactJS Component (.jsx)",
+                "definition": "File JavaScript khusus tempat menuliskan elemen kode HTML secara langsung didalam struktur sintaks JavaScript."
+              },
+              {
+                "name": "useState Hook",
+                "definition": "Fungsi bawaan React untuk mengelola data dinamis. Jika nilai data berubah, React otomatis merender ulang antarmuka web tanpa memicu refresh manual browser."
+              },
+              {
+                "name": "Component Import & Reusability",
+                "definition": "Mekanisme memanggil kembali file komponen terpisah agar dapat digunakan berulang kali di halaman/file lain secara modular."
+              }
+            ],
+            "analogies": {
+              "html": "Bata dan tembok struktur dasar bangunan.",
+              "css": "Cat dinding, dekorasi, dan aspek keindahan luar.",
+              "javascript": "Instalasi arus listrik dan sistem utilitas bergerak.",
+              "react": "Cetak biru manajemen tata kelola perancangan arsitektur agar rapi dan mudah di-scale up."
+            },
+            "bundler_comparison": {
+              "tool": "Vite",
+              "reason_for_shift": "Menggantikan Create React App (CRA) yang lambat dalam proses startup server lokal maupun build aset produksi.",
+              "advantages": [
+                "Startup development server instan dan sangat cepat.",
+                "Hot Module Replacement (HMR) responsif memperbarui perubahan kode langsung di layar browser.",
+                "Proses bundling produksi jauh lebih efisien dan ringkas."
+              ]
+            }
+          }
+        },
+        {
+          "day": 2,
+          "topic": "Supabase & Vercel Deployment",
+          "links": {
+            "vercel_demo": "https://supabase-enuma-t2z9.vercel.app"
+          },
+          "details": {
+            "actions": [
+              "Menghubungkan aplikasi web React Vite dengan infrastruktur cloud database Back-End Supabase.",
+              "Mengonfigurasi fungsionalitas Supabase Browser menuju MCP server di dalam ekosistem Antigravity.",
+              "Implementasi fitur manajemen unggah file ke Supabase Storage Bucket dengan pembatasan ekstensi format .jpg, .png, dan .pdf.",
+              "Melakukan publikasi (deployment) repositori proyek web dari GitHub menuju cloud hosting Vercel.",
+              "Konfigurasi Environment Variables Supabase di panel dashboard Vercel demi menjaga keamanan kredensial data akses publik."
+            ]
+          }
+        },
+        {
+          "day": 3,
+          "topic": "Anti-Gravity, Main Router (9Router) & Tinkercad",
+          "links": {
+            "source_material": "https://examples-id.web.app",
+            "github_portfolio": "https://github.com/baguskrisna-dcotor/portfolio.git"
+          },
+          "details": {
+            "sub_topics": [
+              {
+                "title": "Google Antigravity Platform",
+                "type": "Agentic AI Platform",
+                "features": [
+                  "Sistem Agent-First otonom yang bekerja langsung lintas editor kode, terminal, hingga browser (bukan autocomplete biasa).",
+                  "Mendukung framework Multi-model (bebas berganti model antara Gemini 3 Pro, Claude Sonnet 4.5, atau GPT-OSS).",
+                  "Memiliki Chrome Browser Agent bawaan untuk menguji running local server, otomatisasi simulasi klik, pengisian form, dan pembuatan screenshot/video artifact."
+                ]
+              },
+              {
+                "title": "9Router API Gateway",
+                "type": "Self-hosted Proxy Docker",
+                "endpoint": "http://localhost:7860/v1",
+                "architecture_flow": "Claude Code mengirim format Anthropic -> Diubah 9Router lokal -> Dikirim via Gemini API Key -> Diterjemahkan kembali ke format Anthropic -> Diterima Claude Code.",
+                "docker_commands": {
+                  "start": "docker compose up -d",
+                  "stop": "docker compose stop",
+                  "remove": "docker compose down"
+                }
+              },
+              {
+                "title": "Autodesk Tinkercad 3D Design",
+                "type": "Web-based Prototyping Platform",
+                "import_rules": "Mendukung ekstensi file .stl, .obj, dan .svg dengan limit berkas maksimal sebesar 25 MB.",
+                "shortcuts": {
+                  "orbit_view": "Klik Kanan Mouse + Geser",
+                  "zoom_in_out": "Scroll Wheel Mouse",
+                  "pan_view": "Klik Tengah Mouse + Geser",
+                  "workplane_switch": "Tombol W",
+                  "align_objects": "Tombol L"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "day": 4,
+          "topic": "Wokwi Simulation & Firebase Integration",
+          "links": {
+            "source_material": "https://pelatihan-wokwi.web.app",
+            "github": "https://github.com/baguskrisna-dcotor/Monitor-Suhu-dan-Kelembaban.git"
+          },
+          "details": {
+            "hardware_pins": {
+              "microcontroller": "ESP32 DevKit V1",
+              "sensor": "DHT22 (Temperature & Humidity)",
+              "display": "LCD 16x2 via I2C Backpack (Address 0x27)",
+              "connections": [
+                { "from": "ESP32 3V3", "to": "DHT22 VCC", "wire": "Red" },
+                { "from": "ESP32 GPIO 15", "to": "DHT22 SDA (Data)", "wire": "Green" },
+                { "from": "ESP32 GND", "to": "DHT22 GND", "wire": "Black" },
+                { "from": "ESP32 GPIO 21", "to": "LCD SDA", "wire": "Blue" },
+                { "from": "ESP32 GPIO 22", "to": "LCD SCL", "wire": "Yellow" }
+              ]
+            },
+            "firebase_setup": {
+              "type": "Realtime Database",
+              "server_location": "Singapore (asia-southeast1)",
+              "security_rules": {
+                ".read": true,
+                ".write": true
+              }
+            },
+            "source_code": "#include <WiFi.h>\n#include <HTTPClient.h>\n#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n#include \"DHTesp.h\"\n\nconst char* WIFI_SSID = \"Wokwi-GUEST\";\nconst char* WIFI_PASS = \"\";\nconst char* FIREBASE_URL = \"https://wokwi-enuma-default-rtdb.asia-southeast1.firebasedatabase.app\";\nconst int DHT_PIN = 15;\n\nDHTesp dhtSensor;\nLiquidCrystal_I2C lcd(0x27, 16, 2);\n\nvoid setup() {\n  Serial.begin(115200);\n  dhtSensor.setup(DHT_PIN, DHTesp::DHT22);\n  lcd.init();\n  lcd.backlight();\n  lcd.setCursor(0, 0);\n  lcd.print(\"Menghubungkan...\");\n  WiFi.begin(WIFI_SSID, WIFI_PASS);\n  while (WiFi.status() != WL_CONNECTED) { delay(500); Serial.print(\".\"); }\n  Serial.println(\"\\nWiFi terhubung!\");\n  lcd.clear(); lcd.print(\"WiFi Terhubung!\"); delay(2000); lcd.clear();\n}\n\nvoid kirimKeFirebase(float suhu, float kelembaban) {\n  if (WiFi.status() != WL_CONNECTED) return;\n  HTTPClient http;\n  String url = String(FIREBASE_URL) + \"/sensor.json\";\n  String payload = \"{\\\"suhu\\\":\" + String(suhu, 1) + \",\\\"kelembaban\\\":\" + String(kelembaban, 1) + \"}\";\n  http.begin(url);\n  http.addHeader(\"Content-Type\", \"application/json\");\n  int kodeHTTP = http.PUT(payload);\n  if (kodeHTTP == 200) Serial.println(\">> Sukses Kirim!\");\n  else Serial.printf(\">> Gagal. Code: %d\\n\", kodeHTTP);\n  http.end();\n}\n\nvoid loop() {\n  TempAndHumidity data = dhtSensor.getTempAndHumidity();\n  if (dhtSensor.getStatus() == 0) {\n    Serial.printf(\"Suhu: %.1f C | Lembab: %.1f %%\\n\", data.temperature, data.humidity);\n    lcd.setCursor(0, 0); lcd.print(\"Suhu   : \" + String(data.temperature, 1) + \" C   \");\n    lcd.setCursor(0, 1); lcd.print(\"Lembab : \" + String(data.humidity, 1) + \" %   \");\n    kirimKeFirebase(data.temperature, data.humidity);\n  } else {\n    lcd.setCursor(0, 0); lcd.print(\"Error Sensor!   \");\n  }\n  delay(5000);\n}",
+            "troubleshooting": [
+              { "issue": "Koneksi WiFi Simulator Stuck", "solution": "Gunakan SSID default 'Wokwi-GUEST' dengan password dikosongkan." },
+              { "issue": "HTTP Error 401 / 403", "solution": "Aturan Firebase Rules belum diset ke true atau masa berlaku akun uji coba 30 hari sudah habis." },
+              { "issue": "DHTesp.h Not Found", "solution": "Install 'DHT sensor library for ESPx' melalui panel Library Manager internal Wokwi." },
+              { "issue": "Menyimpan Data Sebagai Log Riwayat", "solution": "Ubah fungsi pengiriman data dari http.PUT(payload) menjadi http.POST(payload) agar Firebase menghasilkan ID node unik." }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
